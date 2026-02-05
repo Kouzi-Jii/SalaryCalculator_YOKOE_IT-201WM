@@ -1,0 +1,11 @@
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\bin\Debug\SalaryCalculator_YOKOE_IT-201WM.exe.config
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\bin\Debug\SalaryCalculator_YOKOE_IT-201WM.exe
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\bin\Debug\SalaryCalculator_YOKOE_IT-201WM.pdb
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\obj\Debug\SalaryCalculator_YOKOE_IT-201WM.csproj.AssemblyReference.cache
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\obj\Debug\SalaryCalculator_YOKOE_IT_201WM.Form1.resources
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\obj\Debug\SalaryCalculator_YOKOE_IT_201WM.Properties.Resources.resources
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\obj\Debug\SalaryCalculator_YOKOE_IT-201WM.csproj.GenerateResource.cache
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\obj\Debug\SalaryCalculator_YOKOE_IT-201WM.csproj.CoreCompileInputs.cache
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\obj\Debug\SalaryCalculator_YOKOE_IT-201WM.exe
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\obj\Debug\SalaryCalculator_YOKOE_IT-201WM.pdb
+C:\Users\C204-28.C204-28\source\repos\SalaryCalculator_YOKOE_IT-201WM\SalaryCalculator_YOKOE_IT-201WM\obj\Debug\SalaryCalculator_YOKOE_IT-201WM.exe.config
